@@ -1,73 +1,98 @@
-# Welcome to your Lovable project
+# FarmaStock
 
-## Project info
+Sistema completo para gerenciamento de estoque de medicamentos em farmácias.
 
-**URL**: https://lovable.dev/projects/3fcef80e-b72e-4e10-84e0-ab2fc3567845
+## Índice
 
-## How can I edit this code?
+- [Sobre o Projeto](#sobre-o-projeto)
+- [Tecnologias Utilizadas](#tecnologias-utilizadas)
+- [Estrutura do Projeto](#estrutura-do-projeto)
+- [Como Rodar Localmente](#como-rodar-localmente)
+- [Scripts Disponíveis](#scripts-disponíveis)
+- [Deploy](#deploy)
+- [Domínio Personalizado](#domínio-personalizado)
 
-There are several ways of editing your application.
+## Sobre o Projeto
 
-**Use Lovable**
+O FarmaStock é uma aplicação web desenvolvida para facilitar o controle de estoque, movimentação, alertas e relatórios de medicamentos em farmácias, com autenticação de usuários e integração com Supabase.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/3fcef80e-b72e-4e10-84e0-ab2fc3567845) and start prompting.
+## Tecnologias Utilizadas
 
-Changes made via Lovable will be committed automatically to this repo.
+- [Vite](https://vitejs.dev/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [shadcn/ui](https://ui.shadcn.com/)
+- [Supabase](https://supabase.com/)
+- [@tanstack/react-query](https://tanstack.com/query/latest)
+- [Radix UI](https://www.radix-ui.com/)
+- [Lucide Icons](https://lucide.dev/)
+- [ESLint](https://eslint.org/)
 
-**Use your preferred IDE**
+## Estrutura do Projeto
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+.
+├── public/                # Arquivos estáticos (favicon, robots.txt, etc)
+├── src/
+│   ├── assets/            # Imagens e outros assets
+│   ├── components/        # Componentes reutilizáveis
+│   │   ├── alerts/        # Componentes de alertas
+│   │   ├── reports/       # Relatórios (estoque, vencimento, etc)
+│   │   ├── ui/            # Componentes de UI (card, button, sidebar, etc)
+│   │   ├── MedicationForm.tsx
+│   │   └── StockUpdateForm.tsx
+│   ├── hooks/             # Hooks customizados (ex: useMedications, use-mobile)
+│   ├── integrations/      # Integrações externas (ex: supabase)
+│   ├── lib/               # Funções utilitárias
+│   ├── pages/             # Páginas principais (Index, Auth, NotFound)
+│   ├── App.tsx            # Componente principal da aplicação
+│   ├── main.tsx           # Ponto de entrada da aplicação
+│   └── index.css          # Estilos globais e design system
+├── supabase/              # Configurações e migrações do Supabase
+├── package.json           # Dependências e scripts
+├── tailwind.config.ts     # Configuração do Tailwind CSS
+├── vite.config.ts         # Configuração do Vite
+├── tsconfig*.json         # Configurações do TypeScript
+└── README.md
 ```
 
-**Edit a file directly in GitHub**
+## Como Rodar Localmente
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. **Clone o repositório:**
+   ```sh
+   git clone <URL_DO_REPO>
+   cd <NOME_DA_PASTA>
+   ```
 
-**Use GitHub Codespaces**
+2. **Instale as dependências:**
+   ```sh
+   npm install
+   ```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+3. **Inicie o servidor de desenvolvimento:**
+   ```sh
+   npm run dev
+   ```
 
-## What technologies are used for this project?
+4. **Acesse:**  
+   Abra [http://localhost:8080](http://localhost:8080) no navegador.
 
-This project is built with:
+## Scripts Disponíveis
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- `npm run dev` — Inicia o servidor de desenvolvimento com hot reload.
+- `npm run build` — Gera a build de produção.
+- `npm run preview` — Visualiza a build de produção localmente.
+- `npm run lint` — Executa o ESLint para análise de código.
 
-## How can I deploy this project?
+## Deploy
 
-Simply open [Lovable](https://lovable.dev/projects/3fcef80e-b72e-4e10-84e0-ab2fc3567845) and click on Share -> Publish.
+Você pode publicar o projeto diretamente pelo [Lovable](https://lovable.dev/projects/3fcef80e-b72e-4e10-84e0-ab2fc3567845) ou configurar um deploy manual em qualquer serviço que suporte aplicações React/Vite.
 
-## Can I connect a custom domain to my Lovable project?
+## Domínio Personalizado
 
-Yes, you can!
+Para conectar um domínio personalizado, acesse o painel do Lovable em Project > Settings > Domains e siga as instruções.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Projeto desenvolvido com ❤️ para facilitar o controle de estoque em farmácias.
